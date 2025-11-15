@@ -25,24 +25,9 @@ title('Self-Convolution of the Pulse Signal');
 Xf = fft(x);  % Compute the FFT of the original signal
 Zf = Xf .* Xf;   % element-wise multiplication
 
-% Frequency vector
-f = (-(N/2):(N/2-1))*(1/N);
-
-% Plot magnitude and phase of Z(ω)
-figure;
-subplot(2,1,1);
-plot(f, fftshift(abs(Zf)), 'LineWidth', 1.5);
-grid on;
-xlabel('Frequency (Hz)');
-ylabel('|Z(\omega)|');
-title('Magnitude Spectrum of Z(\omega)');
-
-subplot(2,1,2);
-plot(f, fftshift(angle(Zf)), 'LineWidth', 1.5);
-grid on;
-xlabel('Frequency (Hz)');
-ylabel('∠Z(\omega)');
-title('Phase Spectrum of Z(\omega)');
+disp(Zf);
+disp(abs(Zf));
+disp(angle(Zf));
 
 %A.3
 % Compute FFT of z(t)
