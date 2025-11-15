@@ -99,8 +99,9 @@ end
 %width = 25 a much narrower part near the origin for the magnitude. The
 %spacing is much less and the nulls are closer together
 
-%this demonstrates the time frequency uncertainty principle where a narrow
-%signal would produce a broader spectrum and vice versa for a wider signal.
+%this demonstrates the scaling property in fourier transform (x(at) <-> 1/|a| X(w/a).As the pulse becomes narrower in time, its Fourier magnitude spectrum becomes wider, and as the pulse becomes wider in time, its spectrum becomes more compressed.
+This shows the inverse relationship between time duration and bandwidth.
+
 
 %A.6
 N = 100; PulseWidth = 10;
@@ -125,5 +126,5 @@ plot_spectrum(w_c,     'w_c(t)', N);
 %copis of X(w) mirrored around 0.
 
 %this is the frequency shifting (modulation property), which says
-%thatmultiplying a signal by a complex exponential shifts the fourier
-%spectrum.
+%that multiplying a signal by e^(jw0t) shifts the fourier
+%spectrum by w0 and multiplying a cosine gives 2 symmetric shifted copies.
